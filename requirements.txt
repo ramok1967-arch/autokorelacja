@@ -1,0 +1,7 @@
+streamlit
+numpy
+hyperspy
+matplotlib
+scipy
+imageio
+Pillow
